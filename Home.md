@@ -20,24 +20,24 @@ which is the array of integer numbers that needs to be sorted
 Data constraints
 the length of the array given as input will not exceed 1000 elements
 
-
-                      ` class MyClass {`
-``    public static void sort_students(Integer[] numbers) {``
-        ``// Write your code here.``
-        ``boolean changed;``
-        ``do {``
-            ``changed = false;``
-            ``for (int i = 1; i < numbers.length; i++) {``
-                ``if (numbers[i-1] > numbers[i]) {``
-                    ``Integer temp = numbers[i-1];``
-                    ``numbers[i-1] = numbers[i];``
-                    ``numbers[i] = temp;``
-                    ``changed = true;``
-                ``}``
-            ``}``
-        ``} while (changed);``
+  
+                     class MyClass {
+                public static void sort_students(Integer[] numbers) {
+                // Write your code here.
+                boolean changed;
+                do {
+                changed = false;
+                 for (int i = 1; i < numbers.length; i++) {
+                  if (numbers[i-1] > numbers[i]) {
+                     Integer temp = numbers[i-1];
+                     numbers[i-1] = numbers[i];
+                     numbers[i] = temp;
+                     changed = true;
+                   }
+                 }
+              } while (changed);
         
-        ``for (Integer n : numbers)``
-            ``System.out.println(n);``
-    ``}``
-`}`
+              for (Integer n : numbers)
+                 System.out.println(n);
+               } 
+            }
